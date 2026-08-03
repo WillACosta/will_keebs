@@ -1,0 +1,197 @@
+(footprint "OLED_128x32"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 7.75 10 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "51b8bb1e-e463-41cb-92b1-4839b3153b25")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "OLED_128x32"
+		(at 5.75 5.75 0)
+		(layer "F.Fab")
+		(uuid "98323f1a-cbd5-4d4c-853f-6f53e557796a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "456c325b-0e13-472d-a0be-43c3aea9c73d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c21ccfbe-3794-401e-b0d8-d20f8e0ac90a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole exclude_from_pos_files)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0 0)
+		(end 0 12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "3e6d4d0a-39e7-40b5-bdde-bf308729ba44")
+	)
+	(fp_line
+		(start 0 0)
+		(end 38 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "41e99c0a-2130-43b3-9582-9447b978669b")
+	)
+	(fp_line
+		(start 5.75 0)
+		(end 5.75 12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "e77c4274-57cd-4359-a240-880ed1381bc0")
+	)
+	(fp_line
+		(start 7.06 2.22)
+		(end 7.06 7.74)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "97ea3eb2-35a3-47d7-b0a7-08e35fae2c2d")
+	)
+	(fp_line
+		(start 7.06 2.22)
+		(end 29.44 2.22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "5ac0bab3-d317-490a-95a0-ce5d409d7753")
+	)
+	(fp_line
+		(start 7.06 7.74)
+		(end 29.44 7.74)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "d4928741-395f-4137-a49b-34898fcf8b78")
+	)
+	(fp_line
+		(start 29.44 7.74)
+		(end 29.44 2.22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "37d82f0a-4436-4f3b-8c04-51145ee207e9")
+	)
+	(fp_line
+		(start 35.75 0)
+		(end 35.75 12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "89e2109b-c30e-4821-8a31-51a6a1fa122b")
+	)
+	(fp_line
+		(start 38 0)
+		(end 38 12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "ff99c03b-2426-4ce5-984e-21ada8b48146")
+	)
+	(fp_line
+		(start 38 12)
+		(end 0 12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "4f647a4b-f5ae-4bef-a023-810c82ddcca2")
+	)
+	(pad "1" thru_hole rect
+		(at 1.6 9.8 180)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e3846d73-2297-40ce-b531-4a7fe0cfc0e3")
+	)
+	(pad "2" thru_hole oval
+		(at 1.6 7.26 180)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "765f3c5e-a9ad-4293-97dc-d6d397b9c217")
+	)
+	(pad "3" thru_hole oval
+		(at 1.6 4.72 180)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c4962a7b-eb46-47e0-9b34-9f46713c0432")
+	)
+	(pad "4" thru_hole oval
+		(at 1.6 2.18 180)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5d242451-c723-4e0e-b8f6-6fde0bc64136")
+	)
+	(embedded_fonts no)
+	(model "${SCOTTOKEEBS_KICAD}/3dmodels/ScottoKeebs_Components.3dshapes/OLED_128x32.step"
+		(offset
+			(xyz 19 -6 2.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

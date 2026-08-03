@@ -1,0 +1,119 @@
+(footprint "mousebites_2mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -4 -2.75 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "86cdd20e-3039-41e2-a67f-891207e52fc4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "mousebites 2mm"
+		(at 0.25 -1.5 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2e9d405f-b234-401b-b0a0-e14c30dc4cce")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ff695559-0fec-4a85-b671-4022f87be02f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "076fedf7-2fee-4608-8765-de5ed3f9a4fc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_arc
+		(start -2 3)
+		(mid -1 2)
+		(end 0 3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "0575d736-9ef2-4378-95be-467af846f3f3")
+	)
+	(fp_arc
+		(start 0 -3)
+		(mid -1 -2)
+		(end -2 -3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "7be295bb-54d9-4abc-aa76-dc85bd2d74bf")
+	)
+	(pad "" np_thru_hole circle
+		(at 0.05 -1.85)
+		(size 0.5 0.5)
+		(drill 0.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "78d83fb3-5091-4342-812a-d16b47ccd6b8")
+	)
+	(pad "" np_thru_hole circle
+		(at 0.05 -1.11)
+		(size 0.5 0.5)
+		(drill 0.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "3f07a0b5-f5ba-422f-ae78-3862194ff658")
+	)
+	(pad "" np_thru_hole circle
+		(at 0.05 -0.37)
+		(size 0.5 0.5)
+		(drill 0.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "e111497b-2ec7-4c7e-b9a4-c1d866bbf2fb")
+	)
+	(pad "" np_thru_hole circle
+		(at 0.05 0.37)
+		(size 0.5 0.5)
+		(drill 0.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "e9f583fe-24da-4ab1-9b7c-0320c4f92565")
+	)
+	(pad "" np_thru_hole circle
+		(at 0.05 1.11)
+		(size 0.5 0.5)
+		(drill 0.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "07d013f4-e22d-40e2-8243-2818de187823")
+	)
+	(pad "" np_thru_hole circle
+		(at 0.05 1.85)
+		(size 0.5 0.5)
+		(drill 0.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "ff089bd1-e043-4bc8-b47a-67c35c063d26")
+	)
+	(embedded_fonts no)
+)
