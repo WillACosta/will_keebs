@@ -1,0 +1,172 @@
+(footprint "Magnet 5pin 2.54mm pitch through hole"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "J5"
+		(at -3.2512 -8.0546 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "19792d37-cc16-4b38-afed-542b4a8a2b2d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Conn_01x05_MountingPin"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "12fd4021-e554-46d3-beaa-b3f34d38b9fd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "35bf3c9d-4e19-4526-87e5-6618f0e5438d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c439c9ba-6fca-4d05-ad99-2ad86e79e8b9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetfile "RP2040 Board V1.0.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.1 7.94)
+		(end -2.1 -7.94)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0c08787b-acc5-4502-a194-52ee46ccda76")
+	)
+	(fp_line
+		(start 2.1 -7.94)
+		(end 2.1 7.94)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9a458e62-d05d-44f6-928e-a6c543976dce")
+	)
+	(fp_arc
+		(start -2.1 -7.94)
+		(mid 0 -10.04)
+		(end 2.1 -7.94)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "11903127-a331-4158-a079-7460483c2e64")
+	)
+	(fp_arc
+		(start 2.1 7.94)
+		(mid 0 10.04)
+		(end -2.1 7.94)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3540c05b-e579-4659-9078-d5e816246775")
+	)
+	(fp_circle
+		(center 0 -7.96)
+		(end 1.6 -7.96)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "e27543fc-b940-45a9-9cbf-a59653dacac1")
+	)
+	(fp_circle
+		(center 0 7.94)
+		(end 1.6 7.94)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "e8dc64e8-3c19-4020-96b9-4635f876f4b3")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 1.23 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d18ef045-b0d2-45d0-bf52-8860c32b9dd4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 -5.08)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9254b105-a702-4119-88b2-b60b027d6dcf")
+	)
+	(pad "2" thru_hole circle
+		(at 0 -2.54)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "492ad292-db09-4ad3-8b61-49effe1f3abc")
+	)
+	(pad "3" thru_hole circle
+		(at 0 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d54c249c-2313-4d26-b1e1-bcf4a257c215")
+	)
+	(pad "4" thru_hole circle
+		(at 0 2.54)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ebc5e8b1-1956-490a-8ef0-ad893d51bf9f")
+	)
+	(pad "5" thru_hole circle
+		(at 0 5.08)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c555edc9-ea50-4504-96cf-2de6b7a432c0")
+	)
+	(embedded_fonts no)
+)
