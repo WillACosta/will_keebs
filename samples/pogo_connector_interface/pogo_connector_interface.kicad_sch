@@ -5,7 +5,7 @@
 	(uuid "64d5f621-8e7b-44cf-922f-73297a892eb9")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x04"
+		(symbol "Connector_Generic:Conn_01x05"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -16,7 +16,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 5.08 0)
+				(at 0 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -25,7 +25,7 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x04"
+			(property "Value" "Conn_01x05"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -57,7 +57,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -90,9 +90,9 @@
 					)
 				)
 			)
-			(symbol "Conn_01x04_1_1"
+			(symbol "Conn_01x05_1_1"
 				(rectangle
-					(start -1.27 3.81)
+					(start -1.27 6.35)
 					(end 1.27 -6.35)
 					(stroke
 						(width 0.254)
@@ -100,6 +100,17 @@
 					)
 					(fill
 						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 				(rectangle
@@ -147,7 +158,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 2.54 0)
+					(at -5.08 5.08 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -165,7 +176,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at -5.08 2.54 0)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -183,7 +194,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
+					(at -5.08 0 0)
 					(length 3.81)
 					(name "Pin_3"
 						(effects
@@ -201,7 +212,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -5.08 0)
+					(at -5.08 -2.54 0)
 					(length 3.81)
 					(name "Pin_4"
 						(effects
@@ -211,6 +222,24 @@
 						)
 					)
 					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1970,6 +1999,16 @@
 		)
 		(uuid "673ab2d8-0fcd-4315-b85f-a6cf19eca518")
 	)
+	(text "Adicionar um pin para servir como detecão\nPara isso adicionamos um \"Pull-Down\", sempre que a corrente\nfor \"LOW\" indica que o periférico está conectado.\n\nQuando desconectado ela é setada como \"HIGH\" (Floating)"
+		(exclude_from_sim no)
+		(at 64.77 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7458c351-42ac-4d88-b35c-4ef6043b5098")
+	)
 	(text "Polyfuse vai proteger de \ncurto circuitos nos contatos\ndo conector"
 		(exclude_from_sim no)
 		(at 99.06 25.4 0)
@@ -1991,10 +2030,16 @@
 		(uuid "d28706a5-2b82-4c20-8e8f-f507467b282d")
 	)
 	(junction
-		(at 101.6 60.96)
+		(at 119.38 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "345ac179-b31e-4864-9f08-758c12f1560b")
+		(uuid "15ad8b44-19fd-4e46-8129-8713fd3df5b6")
+	)
+	(junction
+		(at 104.14 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5aa9f1eb-5fba-4b66-a000-d96a85a112b7")
 	)
 	(junction
 		(at 132.08 41.91)
@@ -2003,16 +2048,10 @@
 		(uuid "6bf6ac59-3566-4534-bba0-80c9efd45759")
 	)
 	(junction
-		(at 104.14 66.04)
+		(at 101.6 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8aeadeac-f291-4a50-8f34-3ca1f5a759e8")
-	)
-	(junction
-		(at 119.38 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b21b086f-5579-4d7a-9a77-0021f5155c20")
+		(uuid "cdceb542-b6bc-4f41-b7e2-ef4065c09b81")
 	)
 	(wire
 		(pts
@@ -2036,7 +2075,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 78.74) (xy 134.62 78.74)
+			(xy 104.14 78.74) (xy 125.73 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2056,7 +2095,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 45.72) (xy 125.73 62.23)
+			(xy 130.81 45.72) (xy 130.81 62.23)
 		)
 		(stroke
 			(width 0)
@@ -2096,6 +2135,26 @@
 	)
 	(wire
 		(pts
+			(xy 127 69.85) (xy 134.62 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f059b8c-e0a9-400e-9b9c-560ebf1372d5")
+	)
+	(wire
+		(pts
+			(xy 100.33 81.28) (xy 127 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6188319b-4058-425b-b4b8-803557344f13")
+	)
+	(wire
+		(pts
 			(xy 101.6 45.72) (xy 105.41 45.72)
 		)
 		(stroke
@@ -2103,6 +2162,16 @@
 			(type default)
 		)
 		(uuid "6e91fe0b-b2b9-44cf-bea5-17c3c25699d5")
+	)
+	(wire
+		(pts
+			(xy 127 81.28) (xy 127 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70870931-0583-473d-81b6-73ebbfd2b149")
 	)
 	(wire
 		(pts
@@ -2126,7 +2195,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 62.23) (xy 134.62 62.23)
+			(xy 130.81 62.23) (xy 134.62 62.23)
 		)
 		(stroke
 			(width 0)
@@ -2136,7 +2205,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 66.04) (xy 104.14 66.04)
+			(xy 95.25 66.04) (xy 104.14 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2146,7 +2215,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 45.72) (xy 125.73 45.72)
+			(xy 119.38 45.72) (xy 130.81 45.72)
 		)
 		(stroke
 			(width 0)
@@ -2156,7 +2225,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 78.74) (xy 134.62 67.31)
+			(xy 125.73 67.31) (xy 125.73 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2166,7 +2235,27 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 60.96) (xy 101.6 60.96)
+			(xy 95.25 72.39) (xy 100.33 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4bc938e-76d5-4771-a74e-1041416c422a")
+	)
+	(wire
+		(pts
+			(xy 100.33 72.39) (xy 100.33 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b77a413f-56ca-4e1d-8c49-ac96da580c28")
+	)
+	(wire
+		(pts
+			(xy 95.25 60.96) (xy 101.6 60.96)
 		)
 		(stroke
 			(width 0)
@@ -2193,6 +2282,16 @@
 			(type default)
 		)
 		(uuid "d58185e8-cec4-4359-b9f3-1a3c84427327")
+	)
+	(wire
+		(pts
+			(xy 125.73 67.31) (xy 134.62 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d80da113-8283-4e16-bb6e-99dff8fcf6c0")
 	)
 	(wire
 		(pts
@@ -2248,9 +2347,33 @@
 			)
 		)
 	)
+	(global_label "DETECT"
+		(shape input)
+		(at 87.63 72.39 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7a149b56-8c22-4a5f-8e36-097f7cfdd25e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 77.8716 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "RX"
 		(shape input)
-		(at 92.71 66.04 180)
+		(at 87.63 66.04 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2260,7 +2383,31 @@
 		)
 		(uuid "afa3ad4d-b0c6-478e-a8c1-5818d78f24eb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 87.2453 66.04 0)
+			(at 82.1653 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "DETECT"
+		(shape input)
+		(at 38.1 52.07 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c7e561ae-1a53-4919-8872-96fdd6b5feee")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 28.3416 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2274,7 +2421,7 @@
 	)
 	(global_label "TX"
 		(shape input)
-		(at 92.71 60.96 180)
+		(at 87.63 60.96 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2284,7 +2431,7 @@
 		)
 		(uuid "c848ae86-6642-4c9d-982e-435c74df9c38")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 87.5477 60.96 0)
+			(at 82.4677 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2474,93 +2621,6 @@
 			(project "pogo_connector_interface"
 				(path "/64d5f621-8e7b-44cf-922f-73297a892eb9"
 					(reference "#PWR029")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
-		(at 139.7 62.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1e19c76f-54cf-49f6-9d97-1f9e4f91fd4c")
-		(property "Reference" "J4"
-			(at 142.748 62.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x04"
-			(at 142.24 64.516 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
-			(at 139.7 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 139.7 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "60824cc9-3bbd-4514-a255-3036dd045eba")
-		)
-		(pin "1"
-			(uuid "63ec6d07-8e06-4683-aa52-770306a7bd8f")
-		)
-		(pin "2"
-			(uuid "ff99d4d2-2bdc-466e-851b-a895f0d2b137")
-		)
-		(pin "3"
-			(uuid "c4cee000-d170-4e0d-a22e-a04f3156e517")
-		)
-		(instances
-			(project "pogo_connector_interface"
-				(path "/64d5f621-8e7b-44cf-922f-73297a892eb9"
-					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -2969,6 +3029,97 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 139.7 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "71023ea4-b7b1-4bf7-b2e0-d4f9d742eef8")
+		(property "Reference" "J1"
+			(at 142.24 63.4999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 142.24 66.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical"
+			(at 139.7 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 139.7 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da32ac6b-c914-4b51-99ae-2850486409db")
+		)
+		(pin "2"
+			(uuid "015f7b32-cfb9-4f33-a316-f07c297b35f5")
+		)
+		(pin "3"
+			(uuid "e7dd12f4-ad4b-4f1f-81b0-c857e5f934f6")
+		)
+		(pin "4"
+			(uuid "93cc1cdc-3cfe-43f7-bbe7-351d53bdf400")
+		)
+		(pin "5"
+			(uuid "4086975d-1cc9-4dc0-b52a-24dcc84454d9")
+		)
+		(instances
+			(project "pogo_connector_interface"
+				(path "/64d5f621-8e7b-44cf-922f-73297a892eb9"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 91.44 45.72 90)
 		(unit 1)
@@ -3048,7 +3199,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 96.52 66.04 90)
+		(at 91.44 66.04 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -3059,7 +3210,7 @@
 		(dnp no)
 		(uuid "96974873-bd02-4ff4-ae27-4f4d3adf98d4")
 		(property "Reference" "R6"
-			(at 96.52 68.58 90)
+			(at 91.44 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3069,7 +3220,7 @@
 			)
 		)
 		(property "Value" "33R"
-			(at 96.52 66.04 90)
+			(at 91.44 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3079,7 +3230,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 96.52 64.262 90)
+			(at 91.44 64.262 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3090,7 +3241,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 66.04 0)
+			(at 91.44 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3101,7 +3252,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 96.52 66.04 0)
+			(at 91.44 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3200,6 +3351,86 @@
 			(project "pogo_connector_interface"
 				(path "/64d5f621-8e7b-44cf-922f-73297a892eb9"
 					(reference "D28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 91.44 72.39 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b9ee4197-6a78-43b3-a76b-ad11641a5e3e")
+		(property "Reference" "R7"
+			(at 91.44 74.93 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100R"
+			(at 91.44 72.39 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 91.44 70.612 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 91.44 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "eb612dda-389d-464d-8c00-1d9fd0a1c717")
+		)
+		(pin "1"
+			(uuid "87a1f4f1-aaad-4de0-b940-831f860fd494")
+		)
+		(instances
+			(project "pogo_connector_interface"
+				(path "/64d5f621-8e7b-44cf-922f-73297a892eb9"
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -3349,7 +3580,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 96.52 60.96 90)
+		(at 91.44 60.96 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3359,7 +3590,7 @@
 		(dnp no)
 		(uuid "ce88c4b3-ed7e-476e-bc3b-fce57d50ffe6")
 		(property "Reference" "R5"
-			(at 96.52 58.42 90)
+			(at 91.44 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3369,7 +3600,7 @@
 			)
 		)
 		(property "Value" "33R"
-			(at 96.52 60.96 90)
+			(at 91.44 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3379,7 +3610,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 96.52 62.738 90)
+			(at 91.44 62.738 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3390,7 +3621,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 60.96 0)
+			(at 91.44 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3401,7 +3632,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 96.52 60.96 0)
+			(at 91.44 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
